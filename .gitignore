@@ -1,0 +1,7 @@
+.DS_Store
+data/
+dataset/
+images/
+*.npz
+*.pth
+*.pkl
